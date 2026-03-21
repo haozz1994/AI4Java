@@ -29,7 +29,6 @@ public class Main {
             System.err.println("  1. MySQL 是否已启动");
             System.err.println("  2. db.setting 配置是否正确");
             System.err.println("  3. 数据库是否存在");
-
             return;
         }
         System.out.println("数据库连接成功！\n");
